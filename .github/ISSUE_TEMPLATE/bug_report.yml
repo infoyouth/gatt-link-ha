@@ -1,0 +1,60 @@
+name: Bug report
+description: Report a GATT Link issue
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Quick report, big help. Please don't include Bluetooth addresses, serial
+        numbers, passwords, or tokens. Downloaded GATT Link diagnostics redact
+        the address and unique ID; review files before attaching.
+
+  - type: input
+    id: ha_version
+    attributes:
+      label: Home Assistant version
+      placeholder: 2026.12.0
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device and firmware
+      placeholder: Thingy:52, firmware 1.2.3 (or "not sure")
+    validations:
+      required: true
+
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection setup (optional)
+      options:
+        - Push + local adapter
+        - Push + ESPHome proxy
+        - Poll + local adapter
+        - Poll + ESPHome proxy
+        - Other / not sure
+
+  - type: textarea
+    id: issue
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+      placeholder: I expected readings after reconnect; the sensor stayed unavailable.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can we reproduce it? (optional)
+      placeholder: 1. Select Push mode. 2. Restart the device. 3. Wait for reconnect.
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics or relevant logs (optional)
+      description: Attach the downloaded integration diagnostics or a few relevant log lines. Remove personal data first.
+      render: text
