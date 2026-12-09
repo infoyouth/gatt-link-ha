@@ -25,10 +25,15 @@ The setup flow does not require a password, token, or network address. To replac
 
 ## Supported devices and sensors
 
-Supported devices include:
+The integration supports Nordic Thingy environment services and connectable
+Bluetooth SIG Environmental Sensing devices that advertise service `0x181A`
+and expose supported characteristics. A profile or standard-service match is
+not by itself a hardware-validation claim.
 
-- Nordic Thingy:52 and Thingy:53 devices advertising the Thingy environment service (Thingy:53 support is based on the shared Thingy UUID/parser implementation and still needs broader physical-hardware validation)
-- Connectable Bluetooth SIG Environmental Sensing devices that advertise service 0x181A and expose supported characteristics
+## Tested devices
+
+- Nordic Thingy:52
+- Seeed XIAO ESP32-S3
 
 Current entities include:
 
