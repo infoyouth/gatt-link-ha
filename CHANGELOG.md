@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.8.3 (2026-12-10)
+
+### Chores
+
+- Add high DPI branding logo
+  ([`01ac371`](https://github.com/infoyouth/gatt-link-ha/commit/01ac371b62e02047fc542838c4056769ec599dd5))
+
+
 ## v0.8.2 (2026-12-10)
 
 ### Bug Fixes
