@@ -48,6 +48,8 @@ def test_marketplace_metadata_and_brand_asset_sizes() -> None:
     assets = {
         "custom_components/gatt_link/brand/icon.png": (256, 256),
         "custom_components/gatt_link/brand/icon@2x.png": (512, 512),
+        "custom_components/gatt_link/brand/logo.png": (640, 180),
+        "custom_components/gatt_link/brand/logo@2x.png": (1280, 360),
     }
     for asset_path, dimensions in assets.items():
         png = (PROJECT_ROOT / asset_path).read_bytes()
