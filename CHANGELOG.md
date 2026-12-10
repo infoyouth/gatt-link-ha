@@ -2,6 +2,30 @@
 
 <!-- version list -->
 
+## v0.8.2 (2026-12-10)
+
+### Bug Fixes
+
+- **deps**: Update dependency gatt-link-ble to v0.8.0
+  ([`eba2a06`](https://github.com/infoyouth/gatt-link-ha/commit/eba2a065b68fbc53238296b76c543b4af63ecb13))
+
+### Chores
+
+- **deps**: Update astral-sh/setup-uv action to v10.4.2
+  ([`e312b63`](https://github.com/infoyouth/gatt-link-ha/commit/e312b63e1b5a70ffe335b0477bdcedbbcfe513c7))
+
+- **deps**: Update dependency python to v3.15.3
+  ([`9c44b33`](https://github.com/infoyouth/gatt-link-ha/commit/9c44b3398e89e7240ff5757e5dd50bcc8e28cdcd))
+
+### Documentation
+
+- Add concise bug report issue form
+  ([`28f44c4`](https://github.com/infoyouth/gatt-link-ha/commit/28f44c48e99032c4a6a58d7b5aff5cda922c459f))
+
+- Simplify tested devices
+  ([`562c449`](https://github.com/infoyouth/gatt-link-ha/commit/562c44955b569afd5845f18071fca1899dc01259))
+
+
 ## v0.8.1 (2026-12-01)
 
 ### Bug Fixes
