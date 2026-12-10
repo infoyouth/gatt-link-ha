@@ -1179,15 +1179,15 @@ wheels = [
 
 [[package]]
 name = "gatt-link-ble"
-version = "0.7.1"
+version = "0.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bleak" },
     { name = "bleak-retry-connector" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b8/ba/52132ead082314eaa36fcdaa74a6f65dfca67395cb4bcb0ab7605c31a9f6/gatt_link_ble-0.7.1.tar.gz", hash = "sha256:41a5d8202055bf45310f9e8d7eb9d87d4b69c2f23a0af5770b35627f5ef67e6b", size = 71956, upload-time = "2026-11-30T12:15:21.097Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fd/33/50375621337b4d2dbed0d64d356c1b78400c67ccbbfdfd99eca5c5fe50a9/gatt_link_ble-0.8.0.tar.gz", hash = "sha256:e183245629b105db435257e666a39997fd762e996d1a3b55725b36a2c53511cd", size = 83111, upload-time = "2026-12-10T08:14:02.615Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ae/ab/a2ed7ed403cb36772e1889ff5d203b575692d39e0a07b8e90bf0537aca86/gatt_link_ble-0.7.1-py3-none-any.whl", hash = "sha256:aea48a92bab3afacbed1f6a5187a77aa22aa241d65bdd5fac050c5894359784b", size = 21151, upload-time = "2026-11-30T12:15:19.953Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/a2/95deb485e00a21536dfb195f4cb0c18b721bbead09e583a328ee8b44a1d2/gatt_link_ble-0.8.0-py3-none-any.whl", hash = "sha256:59f050e2ae95ae1d87619ae59ac28964db161484a6e908e4bbce723be01d6038", size = 21091, upload-time = "2026-12-10T08:14:01.089Z" },
 ]
 
 [[package]]
@@ -1210,7 +1210,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "gatt-link-ble", specifier = "==0.7.1" }]
+requires-dist = [{ name = "gatt-link-ble", specifier = "==0.8.0" }]
 
 [package.metadata.requires-dev]
 dev = [
