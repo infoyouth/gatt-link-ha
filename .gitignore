@@ -1,4 +1,5 @@
 ARCHITECTURE.md
+.github/copilot-instructions.md
 NEW-SPEC.md
 .venv/
 __pycache__/
@@ -7,3 +8,8 @@ __pycache__/
 .ruff_cache/
 .coverage
 dist/
+.vscode/
+docs/hardware-validation.md
+gatt_link_ha_12_month_roadmap.md
+win_ble_bridge.py
+wsl_ble_client.py

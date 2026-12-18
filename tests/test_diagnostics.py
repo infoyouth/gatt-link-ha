@@ -34,7 +34,7 @@ async def test_diagnostics_redact_address_and_unique_id(
     mock_gatt_link_client.state = replace(DEFAULT_STATE, metadata=metadata)
     entry = MockConfigEntry(
         domain=DOMAIN,
-        title="Thingy",
+        title="AA:BB:CC:DD:EE:FF",
         unique_id="aa:bb:cc:dd:ee:ff",
         data={"address": "AA:BB:CC:DD:EE:FF"},
     )
@@ -47,6 +47,7 @@ async def test_diagnostics_redact_address_and_unique_id(
     assert entry.unique_id is not None
     assert entry.unique_id not in serialized
     assert DEFAULT_STATE.address not in serialized
+    assert diagnostics["config_entry"]["title"] == REDACTED
     assert diagnostics["config_entry"]["unique_id"] == REDACTED
     assert diagnostics["config_entry"]["data"]["address"] == REDACTED
     assert diagnostics["device_state"]["address"] == REDACTED

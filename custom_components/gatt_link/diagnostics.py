@@ -9,7 +9,7 @@ from homeassistant.core import HomeAssistant
 from .const import CONF_ADDRESS
 from .coordinator import GattLinkConfigEntry
 
-TO_REDACT = {CONF_ADDRESS, "unique_id"}
+TO_REDACT = {CONF_ADDRESS, "title", "unique_id"}
 
 
 async def async_get_config_entry_diagnostics(
