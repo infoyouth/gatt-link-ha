@@ -2,6 +2,19 @@
 
 <!-- version list -->
 
+## v0.8.4 (2026-12-18)
+
+### Bug Fixes
+
+- Redact config entry titles and localize private files
+  ([`cc59327`](https://github.com/infoyouth/gatt-link-ha/commit/cc593270d2f748ec999a2f0d0fa1f1877d0fa18c))
+
+### Documentation
+
+- Update HACS default repository instructions
+  ([`4f765ef`](https://github.com/infoyouth/gatt-link-ha/commit/4f765ef52d1dd990df0e1a3e825c4ae85b78f797))
+
+
 ## v0.8.3 (2026-12-10)
 
 ### Chores
