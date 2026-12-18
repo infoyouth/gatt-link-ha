@@ -1,6 +1,6 @@
 # GATT Link
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/infoyouth/gatt-link-ha)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/default)
 [![GitHub release](https://img.shields.io/github/v/release/infoyouth/gatt-link-ha)](https://github.com/infoyouth/gatt-link-ha/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
@@ -9,13 +9,12 @@ GATT Link integrates Nordic Thingy devices and compatible Bluetooth SIG environm
 ## Quick links
 
 [![Open in Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start?domain=gatt_link)
-[![Add Integration via HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?repository=infoyouth/gatt-link-ha)
 
 * **Source & issues:** [GitHub repository](https://github.com/infoyouth/gatt-link-ha) | [Report a bug](https://github.com/infoyouth/gatt-link-ha/issues)
 
 ## Installation
 
-1. Install GATT Link from HACS.
+1. GATT Link is available directly in the HACS default catalogue. Open HACS → Integrations, search for **GATT Link**, and select **Download**.
 2. Restart Home Assistant.
 3. Ensure Bluetooth is available through a local adapter or a Home Assistant Bluetooth proxy.
 4. Open the setup link above or go to Settings > Devices & services and add the integration.
@@ -69,7 +68,7 @@ In Push mode, connection status reflects the persistent BLE connection. In Poll 
 - Connection fails through an ESP32 proxy: free a connection slot or switch the device to Poll and disconnect.
 - Values update less often than expected: check the selected connection mode and polling interval.
 - Entities are unavailable: confirm Bluetooth range, adapter availability, and proxy reachability.
-- Need diagnostics: use the integration diagnostics export; addresses and IDs are automatically redacted.
+- Need diagnostics: use the integration diagnostics export; Bluetooth addresses, config entry titles, and unique IDs are automatically redacted.
 
 ## Contributor documentation
 
